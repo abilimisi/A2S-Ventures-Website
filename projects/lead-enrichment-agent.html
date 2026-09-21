@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="A Python-based autonomous lead enrichment agent that crawls company websites, builds contextual information and uses LLM-powered extraction to enrich lead and company data."
+    >
+
+    <meta
+        name="theme-color"
+        content="#0F172A"
+    >
+
+
+    <title>
+        Lead Enrichment Agent | A2S Ventures Pvt. Ltd.
+    </title>
+
+
+    <!-- Favicon -->
+
+    <link
+        rel="icon"
+        type="image/svg+xml"
+        href="../assets/images/a2s-favicon.svg"
+    >
+
+
+    <!-- Google Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Bootstrap -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+
+    <!-- Font Awesome -->
+
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        rel="stylesheet"
+    >
+
+
+    <!-- AOS -->
+
+    <link
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+        rel="stylesheet"
+    >
+
+
+    <!-- Main CSS -->
+
+    <link
+        href="../assets/css/style.css"
+        rel="stylesheet"
+    >
+
+
+    <!-- Project Detail CSS -->
+
+    <link
+        href="../assets/css/project-detail.css"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ================= SKIP LINK ================= -->
+
+<a
+    class="skip-link"
+    href="#main-content"
+>
+    Skip to content
+</a>
+
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav
+    class="navbar navbar-expand-xl fixed-top premium-navbar"
+    id="mainNav"
+    aria-label="Main navigation"
+>
+
+    <div class="container">
+
+
+        <!-- Logo -->
+
+        <a
+            class="navbar-brand"
+            href="../index.html"
+            aria-label="A2S Ventures Pvt. Ltd. home"
+        >
+
+            <img
+                src="../assets/images/a2s-logo.png"
+                alt="A2S Ventures Pvt. Ltd."
+                class="brand-logo"
+            >
+
+        </a>
+
+
+
+        <!-- Mobile Menu Button -->
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarContent"
+            aria-controls="navbarContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+        >
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+
+
+        <!-- Navigation -->
+
+        <div
+            class="collapse navbar-collapse"
+            id="navbarContent"
+        >
+
+            <ul
+                class="navbar-nav mx-auto align-items-xl-center"
+            >
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="../index.html"
+                    >
+                        Home
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="../services.html"
+                    >
+                        Services
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="../projects.html"
+                    >
+                        Projects
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="../index.html#products"
+                    >
+                        A2S Nexus
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="../about.html"
+                    >
+                        About
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="../contact.html"
+                    >
+                        Contact
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+
+
+            <!-- CTA -->
+
+            <a
+                class="btn btn-brand btn-nav"
+                href="../contact.html"
+            >
+
+                Discuss a Requirement
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= MAIN ================= -->
+
+<main id="main-content">
+
+        <!-- ================= PROJECT HERO ================= -->
+
+    <section class="project-detail-hero">
+
+        <div class="container">
+
+            <div class="project-hero-grid">
+
+
+                <!-- ================= LEFT: PROJECT INFORMATION ================= -->
+
+                <div class="project-hero-content">
+
+                    <div class="project-type">
+                        AI-Powered Lead Intelligence Platform
+                    </div>
+
+
+                    <h1>
+                        Lead Enrichment Agent
+                    </h1>
+
+
+                    <p class="project-hero-description">
+                        A Python-based autonomous agent that crawls company
+                        websites, builds contextual information and uses
+                        LLM-powered extraction to enrich lead and company data.
+                    </p>
+
+
+                    <!-- Project Information -->
+
+                    <div class="project-hero-meta">
+
+
+                        <div class="project-meta-item">
+
+                            <i class="fa-solid fa-robot"></i>
+
+                            <div>
+
+                                <span>Technology</span>
+
+                                <strong>
+                                    Python &amp; LLM
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="project-meta-item">
+
+                            <i class="fa-solid fa-database"></i>
+
+                            <div>
+
+                                <span>Focus</span>
+
+                                <strong>
+                                    Lead Intelligence
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- CTA -->
+
+                    <a
+                        class="project-hero-link"
+                        href="../contact.html?interest=AI%20Lead%20Intelligence"
+                    >
+
+                        Discuss a Similar Solution
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- ================= RIGHT: PROJECT IMAGE ================= -->
+
+                <div class="project-cover">
+
+                    <div class="project-cover-inner">
+
+                        <img
+                            src="../assets/images/projects/lead-enrichment_01.png"
+                            alt="Python-based Autonomous Lead Enrichment Agent preview"
+                        >
+
+                    </div>
+
+
+                    <div class="project-image-label">
+
+                        <i class="fa-solid fa-robot"></i>
+
+                        AI-Powered Lead Intelligence
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OVERVIEW ================= -->
+
+    <section class="project-overview">
+
+        <div class="container">
+
+
+            <div class="project-overview-grid">
+
+
+                <!-- LEFT -->
+
+                <div>
+
+
+                    <div class="section-kicker">
+
+                        Overview
+
+                    </div>
+
+
+
+                    <h2>
+
+                        Automating the path from company websites to
+                        actionable lead intelligence.
+
+                    </h2>
+
+
+
+                    <p>
+
+                        The Python-based Autonomous Lead Enrichment Agent
+                        is designed to automate the process of discovering,
+                        collecting and enriching company information from
+                        publicly available website content.
+
+                    </p>
+
+
+
+                    <p>
+
+                        The agent crawls relevant company pages, builds
+                        structured context from the collected information
+                        and uses an LLM-powered extraction workflow to
+                        identify useful company and lead attributes.
+
+                    </p>
+
+
+                </div>
+
+
+
+                <!-- RIGHT -->
+
+                <div>
+
+
+                    <div class="section-kicker">
+
+                        Key Areas
+
+                    </div>
+
+
+
+                    <div class="project-feature-list">
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Automated website crawling
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Company context building
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            LLM-powered information extraction
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Structured lead enrichment
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Schema-based data processing
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Extraction confidence evaluation
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= AGENT WORKFLOW ================= -->
+
+    <section class="project-overview">
+
+        <div class="container">
+
+
+            <div class="project-overview-grid">
+
+
+                <!-- LEFT -->
+
+                <div>
+
+
+                    <div class="section-kicker">
+
+                        Agent Workflow
+
+                    </div>
+
+
+
+                    <h2>
+
+                        From web discovery to structured intelligence.
+
+                    </h2>
+
+
+
+                    <p>
+
+                        The agent follows a structured enrichment workflow
+                        that combines website crawling, content cleaning,
+                        contextual processing and LLM-based extraction.
+
+                    </p>
+
+
+
+                    <p>
+
+                        This workflow reduces the need for manually
+                        researching company websites and organizing
+                        relevant information into structured lead data.
+
+                    </p>
+
+
+                </div>
+
+
+
+                <!-- RIGHT -->
+
+                <div>
+
+
+                    <div class="section-kicker">
+
+                        Processing Flow
+
+                    </div>
+
+
+
+                    <div class="project-feature-list">
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-globe"></i>
+
+                            Discover company website
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-spider"></i>
+
+                            Crawl relevant web content
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-filter"></i>
+
+                            Clean and prepare content
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-layer-group"></i>
+
+                            Build contextual information
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-brain"></i>
+
+                            Extract structured information with an LLM
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Evaluate extraction confidence
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= AI & EXTRACTION ================= -->
+
+    <section class="project-overview">
+
+        <div class="container">
+
+
+            <div class="project-overview-grid">
+
+
+                <!-- LEFT -->
+
+                <div>
+
+
+                    <div class="section-kicker">
+
+                        AI-Powered Enrichment
+
+                    </div>
+
+
+
+                    <h2>
+
+                        Turning unstructured web content into useful data.
+
+                    </h2>
+
+
+
+                    <p>
+
+                        Company websites contain valuable information,
+                        but the information is often distributed across
+                        different pages and presented in unstructured
+                        formats.
+
+                    </p>
+
+
+
+                    <p>
+
+                        The agent processes this content and uses an
+                        LLM-based extraction layer to transform relevant
+                        information into a structured format suitable
+                        for lead enrichment workflows.
+
+                    </p>
+
+
+                </div>
+
+
+
+                <!-- RIGHT -->
+
+                <div>
+
+
+                    <div class="section-kicker">
+
+                        Intelligence Layer
+
+                    </div>
+
+
+
+                    <div class="project-feature-list">
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-file-lines"></i>
+
+                            Unstructured website content
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-database"></i>
+
+                            Structured information schema
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                            LLM-based extraction
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+
+                            Context-aware processing
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-shield-check"></i>
+
+                            Confidence evaluation
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= TECHNOLOGY ================= -->
+
+    <section class="project-overview">
+
+        <div class="container">
+
+
+            <div class="project-overview-grid">
+
+
+                <!-- LEFT -->
+
+                <div>
+
+
+                    <div class="section-kicker">
+
+                        Technology
+
+                    </div>
+
+
+
+                    <h2>
+
+                        A Python-first architecture for autonomous enrichment.
+
+                    </h2>
+
+
+
+                    <p>
+
+                        The solution is built around Python-based processing
+                        components with dedicated stages for crawling,
+                        content preparation, contextual processing,
+                        structured extraction and confidence evaluation.
+
+                    </p>
+
+
+                </div>
+
+
+
+                <!-- RIGHT -->
+
+                <div>
+
+
+                    <div class="section-kicker">
+
+                        Technology Areas
+
+                    </div>
+
+
+
+                    <div class="project-feature-list">
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-brands fa-python"></i>
+
+                            Python
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-globe"></i>
+
+                            Web Crawling
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-brain"></i>
+
+                            Large Language Models
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-code"></i>
+
+                            Structured Data &amp; Schemas
+
+                        </div>
+
+
+
+                        <div class="project-feature">
+
+                            <i class="fa-solid fa-chart-simple"></i>
+
+                            Confidence Scoring
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="project-cta">
+
+        <div class="container">
+
+
+            <div class="project-cta-inner">
+
+
+                <div>
+
+
+                    <h2>
+
+                        Need an intelligent automation solution?
+
+                    </h2>
+
+
+
+                    <p>
+
+                        Tell us what information, workflow or business
+                        process you want to automate.
+
+                    </p>
+
+
+                </div>
+
+
+
+                <a
+                    class="btn btn-light-premium btn-lg"
+                    href="../contact.html?interest=AI%20Lead%20Enrichment"
+                >
+
+                    Discuss a Similar Project
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer">
+
+    <div class="container">
+
+
+        <div class="footer-top">
+
+
+            <!-- Footer Brand -->
+
+            <div class="footer-brand">
+
+
+                <img
+                    src="../assets/images/a2s-logo-footer.png"
+                    alt="A2S Ventures Pvt. Ltd."
+                    class="footer-logo"
+                >
+
+
+                <p>
+
+                    One partner for technology, business, property,
+                    industry and experience-led solutions.
+
+                </p>
+
+
+
+                <div class="social-links">
+
+
+                    <a
+                        href="#"
+                        aria-label="LinkedIn"
+                    >
+
+                        <i class="fa-brands fa-linkedin-in"></i>
+
+                    </a>
+
+
+
+                    <a
+                        href="#"
+                        aria-label="Instagram"
+                    >
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+
+
+                    <a
+                        href="#"
+                        aria-label="Facebook"
+                    >
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Footer Links -->
+
+            <div class="footer-links-grid">
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        Company
+                    </h3>
+
+
+                    <a href="../about.html">
+                        About A2S
+                    </a>
+
+
+                    <a href="../projects.html">
+                        Projects
+                    </a>
+
+
+                    <a href="../contact.html">
+                        Contact
+                    </a>
+
+                </div>
+
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        Solutions
+                    </h3>
+
+
+                    <a href="../technology.html">
+                        Technology
+                    </a>
+
+
+                    <a href="../real-estate.html">
+                        Real Estate
+                    </a>
+
+
+                    <a href="../business-solutions.html">
+                        Business
+                    </a>
+
+
+                    <a href="../industrial-solutions.html">
+                        Industrial
+                    </a>
+
+                </div>
+
+
+
+                <div class="footer-column">
+
+                    <h3>
+                        More
+                    </h3>
+
+
+                    <a href="../events.html">
+                        Events
+                    </a>
+
+
+                    <a href="../services.html">
+                        All Services
+                    </a>
+
+
+                    <a href="../index.html#products">
+                        A2S Nexus
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- Newsletter -->
+
+            <div class="footer-newsletter">
+
+                <h3>
+
+                    Ideas, opportunities and solutions.
+
+                </h3>
+
+
+                <p>
+
+                    Get occasional updates from the A2S ecosystem.
+
+                </p>
+
+
+                <form id="newsletterForm">
+
+                    <div class="newsletter-input">
+
+                        <input
+                            type="email"
+                            aria-label="Email for newsletter"
+                            placeholder="Your email address"
+                            required
+                        >
+
+
+                        <button
+                            type="submit"
+                            aria-label="Subscribe"
+                        >
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <small id="newsletterMessage">
+
+                        No spam. Only useful updates.
+
+                    </small>
+
+                </form>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
+
+            <span>
+
+                © <span id="currentYear"></span>
+                A2S Ventures Pvt. Ltd.. All rights reserved.
+
+            </span>
+
+
+            <div>
+
+                <a href="../privacy.html">
+                    Privacy Policy
+                </a>
+
+
+                <a href="../terms.html">
+                    Terms &amp; Conditions
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top"
+>
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+
+<!-- ================= SCRIPTS ================= -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<script
+    src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+</script>
+
+
+<script src="../assets/js/script.js"></script>
+
+
+</body>
+
+</html>
